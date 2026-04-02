@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
  
 
-#Task 1 - Build App
+#Task 1 - Build Sales App
 
 ##Displays a title and a short subheader describing the app
 st.title("Sales Summary Dashboard")
